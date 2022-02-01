@@ -5,7 +5,7 @@ Kan ik een toestel (afstandsbediening of remote control) ontwerpen die een basis
 
 [Diagrams](https://github.com/houdaerttim/HomeRemoteSwitch/wiki/Diagrams)
 
-ESP32
+[ESP32](https://github.com/houdaerttim/HomeRemoteSwitch/wiki/ESP32)
 
 Main Processor
 
